@@ -1,3 +1,4 @@
+# Pull requests for new versions are off (limit 0). Security updates have a limit of their own.
 version: 2
 updates:
   - package-ecosystem: npm
@@ -7,6 +8,7 @@ updates:
       day: monday
       time: "09:00"
       timezone: America/New_York
+    open-pull-requests-limit: 0
 
   - package-ecosystem: github-actions
     directory: /
@@ -15,4 +17,4 @@ updates:
       day: monday
       time: "09:15"
       timezone: America/New_York
-    open-pull-requests-limit: 10
+    open-pull-requests-limit: 0
